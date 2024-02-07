@@ -9,9 +9,9 @@ Date: 2/8/2024
 
 ## Summary
 
-## Testing Description
+## Equipment
 
-## Design and Methods
+## Testing, Design, and Methods
 
 ## Results
 
