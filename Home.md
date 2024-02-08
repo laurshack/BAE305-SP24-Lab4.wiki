@@ -1,4 +1,4 @@
-********# Lab 4 Report - Go Big: Operational Amplifiers *****Incomplete***
+# Lab 4 Report - Go Big: Operational Amplifiers *****Incomplete***
 
 Group members:
 * Anastasia Myers
@@ -24,17 +24,43 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 
 ## Testing, Design, and Methods
 
-###Part 1 - Limits of Op Amps
+### Part 1 - Limits of Op Amps
 
-####Circuit 1 - Unity gain inverting op amp
+#### Circuit 1 - Unity gain inverting op amp
 
-####Circuit 2 - Moderate gain inverting op amp
+#### Circuit 2 - Moderate gain inverting op amp
 
-####Circuit 3 - High gain inverting op amp
+#### Circuit 3 - High gain inverting op amp
 
-###Part 2 - Op Amps and frequency response
+### Part 2 - Op Amps and frequency response
 
 ## Results
+
+Real values of the resistors
+| Resistor (nominal value) | Actual value (Ohm) |
+|:------------------------:|:------------------:|
+|   68kΩ                   |  67.3kΩ            |
+|   68kΩ                   |  67.8kΩ            |
+|   8.2kΩ                  |  8.09kΩ            |
+|   330kΩ                  |  333.3kΩ           |
+|   1kΩ                    |  981Ω              |
+|   1.5MΩ                  |  1.483MΩ           |
+|   22kΩ                   |  21.5kΩ            |
+|   220kΩ                  |  218.9kΩ           |
+
+Real Values of the capacitors
+| Capacitor (nominal value) | Actual value (Farad) |
+|:-------------------------:|:------------------:|
+|   1nF                     |  1.26nF            |
+|   100nF                   |  94.5nF            |
+
+### Part 1 - Limits of Op Amps
+
+#### Circuit 1 - Unity gain inverting op amp
+
+#### Circuit 2 - Moderate gain inverting op amp
+
+#### Circuit 3 - High gain inverting op amp
 
 
 ## Discussion
