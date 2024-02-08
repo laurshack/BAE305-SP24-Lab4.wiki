@@ -28,9 +28,15 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 
 #### Circuit 1 - Unity gain inverting op amp
 
+1. Construct the circuit below on a breadboard
+
 #### Circuit 2 - Moderate gain inverting op amp
 
+1. Construct the circuit below on a breadboard
+
 #### Circuit 3 - High gain inverting op amp
+
+1. Construct the circuit below on a breadboard
 
 ### Part 2 - Op Amps and frequency response
 
