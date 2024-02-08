@@ -12,6 +12,15 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 
 ## Equipment
 
+- Power Supply: Global Specialties 1403
+- Digital Multi-meter: Fluke 87
+- JAMECO ValuePro Breadboard
+- Oscilloscope: Tektronix TDS 2012
+- Function generator: BK Precision 4001A
+- Resistors: 1kΩ, 4.7kΩ, 8.2kΩ, 68kΩ, 150kΩ, 330kΩ, 1.5MΩ
+- Capacitor: 0.1µ
+- LM741 Op Amp
+- Trimmer potentiometers: 1kΩ, 10kΩ, 100kΩ
 
 ## Testing, Design, and Methods
 
