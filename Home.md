@@ -181,3 +181,4 @@ Input vs Output Voltages
 
 
 ## Conclusion
+This lab demonstrated how to use an op amp, specifically the 8 pin DIP op amp chip. in basic amplifying and signal conditioning circuits. Part one of this lab demonstrated that these op amps are mostly effective when used at voltages between -12V and +12V. This is shown in our data from circuit one, where the output voltage is almost exactly the negative value of the input voltage, except for the data points where $V_{in}$ is greater than 12V or less than -12V. Part two demonstrated
