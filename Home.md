@@ -30,6 +30,7 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 
 1. Construct the circuit below on a breadboard
 
+![Lab4Circuit1 2](https://github.com/laurshack/BAE305-SP24-Lab4/assets/130409872/dae46e5f-82c1-4f5a-859b-fee466bedf39)
 
 2. Drive the voltage divider with the positive and negative power supplies. Using the potentiometer, change the input voltage between its negative and positive saturation points. Record at least 9 values of both $V_{in}$ and $V_{out}$ between the saturation points. 
 
@@ -40,6 +41,7 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 
 1. Construct the circuit below on a breadboard
 
+![Lab4Circuit2](https://github.com/laurshack/BAE305-SP24-Lab4/assets/130409872/ac235ecd-f359-457b-8405-0fcaea0fe3d3)
 
 2. Connect the function generator to Vi and use the oscilloscope to plot $V_{in}$ in channel 1 and $V_{out}$ in channel 2.
 
@@ -49,6 +51,8 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 #### Circuit 3 - High gain inverting op amp circuit
 
 1. Construct the circuit below on a breadboard
+
+![Lab3Circuit3](https://github.com/laurshack/BAE305-SP24-Lab4/assets/130409872/c1a76bf2-1f12-4e96-b9a5-348381ff2435)
 
 2. Connect the function generator to Vi and use the oscilloscope to plot $V_{in}$ in channel 1 and $V_{out}$ in channel 2.
 
@@ -60,6 +64,8 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 
 1. Construct the circuit below on a breadboard
 
+![Lab4Circuit4](https://github.com/laurshack/BAE305-SP24-Lab4/assets/130409872/9b86bc7e-1eab-4891-b8d8-0ac7238cbd53)
+
 2. Connect the function generator to $V_{in}$ and the oscilloscope to $V_{in}$ and $V_{out}$. Observe the differences between $V_{in}$ and $V_{out}$ on the O-scope. 
 
 3. Estimate the gain and increase the frequency to find the frequency limit for this circuit. 
@@ -67,6 +73,8 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 #### Circuit 5 - integrating op amp circuit
 
 1. Construct the circuit below on a breadboard
+
+![Lab4Circuit5](https://github.com/laurshack/BAE305-SP24-Lab4/assets/130409872/9dbfa0e5-067d-4030-b25a-243657f18fc7)
 
 2. Connect the function generator to $V_{in}$ and the oscilloscope to $V_{in}$ and $V_{out}$. Observe the waveforms for 10kHz, 2Vp-p, sine, square and triangle waves.
 
@@ -76,6 +84,8 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 
 1. Construct the circuit below on a breadboard
 
+![Lab4Circuit6](https://github.com/laurshack/BAE305-SP24-Lab4/assets/130409872/ce1a31f6-1f0a-46b1-846d-2dd95441c174)
+
 2. Connect the function generator to $V_{in}$ and the oscilloscope to $V_{in}$ and $V_{out}$. Observe the waveforms for 10kHz, 2Vp-p, sine, square and triangle waves.
 
 3. Change the voltage and frequency and note any differences
@@ -83,24 +93,6 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 ## Results
 
 ### Part 1
-
-#### Circuit 1 - Unity gain inverting op amp circuit
-
-Input vs Output Voltages
-
-|  | $V_{in}$ | $V_{out}$ |
-|:----:|:--------:|:-----:|
-|1| -15.00| 14.24|
-|2| -12.55|12.59|
-|3|-10.77|10.81|
-|4| -7.65|7.68|
-|5| -4.82|4.84|
-|6| -0.335|0.354|
-|7| 2.08|-2.075|
-|8| 6.94|-6.95|
-|9|10.39|-10.4|
-| 10 | 13.52| -12.93|
-
 
 Real values of the resistors
 | Resistor (nominal value) | Actual value (Ohm) |
@@ -119,6 +111,25 @@ Real Values of the capacitors
 |:-------------------------:|:------------------:|
 |   1nF                     |  1.26nF            |
 |   100nF                   |  94.5nF            |
+
+#### Circuit 1 - Unity gain inverting op amp circuit
+
+Input vs Output Voltages
+
+|  | $V_{in}$ | $V_{out}$ |
+|:----:|:--------:|:-----:|
+|1| -15.00| 14.24|
+|2| -12.55|12.59|
+|3|-10.77|10.81|
+|4| -7.65|7.68|
+|5| -4.82|4.84|
+|6| -0.335|0.354|
+|7| 2.08|-2.075|
+|8| 6.94|-6.95|
+|9|10.39|-10.4|
+| 10 | 13.52| -12.93|
+
+![Lab4](https://github.com/laurshack/BAE305-SP24-Lab4/assets/130409872/ffb7794a-d78c-4c53-a96b-d4120d9ab1a1)
 
 ### Part 1 - Limits of Op Amps
 
