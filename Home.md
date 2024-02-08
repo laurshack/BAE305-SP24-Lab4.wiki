@@ -1,4 +1,4 @@
-# Lab 4 Report - Go Big: Operational Amplifiers *****Incomplete***
+********# Lab 4 Report - Go Big: Operational Amplifiers *****Incomplete***
 
 Group members:
 * Anastasia Myers
@@ -24,6 +24,15 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 
 ## Testing, Design, and Methods
 
+###Part 1 - Limits of Op Amps
+
+####Circuit 1 - Unity gain inverting op amp
+
+####Circuit 2 - Moderate gain inverting op amp
+
+####Circuit 3 - High gain inverting op amp
+
+###Part 2 - Op Amps and frequency response
 
 ## Results
 
