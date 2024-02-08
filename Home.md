@@ -143,23 +143,17 @@ Input vs Output Voltages
 
 ![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/cbb6dd6c-cf95-47ac-a004-eb0416ded5e1)
 
-![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/1ee84ecd-d7e9-4877-9d94-a25df87376fa)
-
-![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/c3ab1952-4516-46aa-826b-1acf34d46e44)
-
-![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/a56399d7-f7b0-4680-b69f-978d62d8084e)
-
-
 #### Circuit 3 - High gain inverting op amp
 
-
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/1ee84ecd-d7e9-4877-9d94-a25df87376fa)
 
 ### Part 2
 
 #### Circuit 4 - Voltage follower op amp circuit
 
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/c3ab1952-4516-46aa-826b-1acf34d46e44)
 
-
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/a56399d7-f7b0-4680-b69f-978d62d8084e)
 
 #### Circuit 5 - integrating op amp circuit
 
