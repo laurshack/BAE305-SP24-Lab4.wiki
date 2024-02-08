@@ -26,21 +26,81 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 
 ### Part 1 - Limits of Op Amps
 
-#### Circuit 1 - Unity gain inverting op amp
+#### Circuit 1 - Unity gain inverting op amp circuit
 
 1. Construct the circuit below on a breadboard
 
-#### Circuit 2 - Moderate gain inverting op amp
+
+2. Drive the voltage divider with the positive and negative power supplies. Using the potentiometer, change the input voltage between its negative and positive saturation points. Record at least 9 values of both $V_{in}$ and $V_{out}$ between the saturation points. 
+
+3. Make a graph comparing expected and actual results. 
+
+
+#### Circuit 2 - Moderate gain inverting op amp circuit
 
 1. Construct the circuit below on a breadboard
 
-#### Circuit 3 - High gain inverting op amp
+
+2. Connect the function generator to Vi and use the oscilloscope to plot $V_{in}$ in channel 1 and $V_{out}$ in channel 2.
+
+3. Measure and calculate the gain of the circuit using the oscilloscope. 
+
+
+#### Circuit 3 - High gain inverting op amp circuit
 
 1. Construct the circuit below on a breadboard
+
+2. Connect the function generator to Vi and use the oscilloscope to plot $V_{in}$ in channel 1 and $V_{out}$ in channel 2.
+
+3. Measure and calculate the gain of the circuit using the oscilloscope. 
 
 ### Part 2 - Op Amps and frequency response
 
+#### Circuit 4 - Voltage follower op amp circuit
+
+1. Construct the circuit below on a breadboard
+
+2. Connect the function generator to $V_{in}$ and the oscilloscope to $V_{in}$ and $V_{out}$. Observe the differences between $V_{in}$ and $V_{out}$ on the O-scope. 
+
+3. Estimate the gain and increase the frequency to find the frequency limit for this circuit. 
+ 
+#### Circuit 5 - integrating op amp circuit
+
+1. Construct the circuit below on a breadboard
+
+2. Connect the function generator to $V_{in}$ and the oscilloscope to $V_{in}$ and $V_{out}$. Observe the waveforms for 10kHz, 2Vp-p, sine, square and triangle waves.
+
+3. Change the voltage and frequency and note any differences
+
+#### Circuit 6 - differentiating op amp circuit
+
+1. Construct the circuit below on a breadboard
+
+2. Connect the function generator to $V_{in}$ and the oscilloscope to $V_{in}$ and $V_{out}$. Observe the waveforms for 10kHz, 2Vp-p, sine, square and triangle waves.
+
+3. Change the voltage and frequency and note any differences
+
 ## Results
+
+### Part 1
+
+#### Circuit 1 - Unity gain inverting op amp circuit
+
+Input vs Output Voltages
+
+|  | $V_{in}$ | $V_{out}$ |
+|:----:|:--------:|:-----:|
+|1| -15.00| 14.24|
+|2| -12.55|12.59|
+|3|-10.77|10.81|
+|4| -7.65|7.68|
+|5| -4.82|4.84|
+|6| -0.335|0.354|
+|7| 2.08|-2.075|
+|8| 6.94|-6.95|
+|9|10.39|-10.4|
+| 10 | 13.52| -12.93|
+
 
 Real values of the resistors
 | Resistor (nominal value) | Actual value (Ohm) |
@@ -64,9 +124,50 @@ Real Values of the capacitors
 
 #### Circuit 1 - Unity gain inverting op amp
 
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/8a5632b3-5e89-4d95-abb9-b2188b73a16b)
+
+
+
 #### Circuit 2 - Moderate gain inverting op amp
 
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/cbb6dd6c-cf95-47ac-a004-eb0416ded5e1)
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/1ee84ecd-d7e9-4877-9d94-a25df87376fa)
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/c3ab1952-4516-46aa-826b-1acf34d46e44)
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/a56399d7-f7b0-4680-b69f-978d62d8084e)
+
+
 #### Circuit 3 - High gain inverting op amp
+
+
+
+### Part 2
+
+#### Circuit 4 - Voltage follower op amp circuit
+
+
+
+
+#### Circuit 5 - integrating op amp circuit
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/a2b0bcb1-6d4f-4d58-84f1-b4377e1c49e9)
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/800d5449-c313-425d-91c6-55ad90ac090d)
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/15dd58cb-205b-4d15-9911-0e496f610db9)
+
+
+#### Circuit 6 - differentiating op amp circuit
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/12ef93fe-aff2-4ad4-a787-42711d0ee23f)
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/e87a888b-c579-4392-a531-f37ef948d40b)
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/cfe1bfa8-205b-425b-b9f5-851070d8a6bc)
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/907cb73e-dd1f-444e-a614-988e0aa08740)
 
 
 ## Discussion
