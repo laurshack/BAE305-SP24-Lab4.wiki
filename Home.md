@@ -8,7 +8,7 @@ Group members:
 Date: 2/8/2024
 
 ## Summary
-
+The purpose of this lab was to become familiar with operational amplifiers (op amps). This included creating circuits where the op amps functioned as an amplifier and another where it worked as a signal conditioner. This lab was also intended to help demonstrate the limitations of op amps. This was done by constructing multiple circuits with different op amp usages. For example, we worked with inverting operational amplifiers, a voltage follower, and a differentiating circuit.
 
 ## Equipment
 
