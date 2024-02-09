@@ -28,6 +28,9 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 
 #### Circuit 1 - Unity gain inverting op amp circuit
 
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/520989f7-ea95-4f26-9f98-b824c2f53ecc)
+
+
 1. Construct the circuit below on a breadboard
 
 ![Lab4Circuit1 2](https://github.com/laurshack/BAE305-SP24-Lab4/assets/130409872/dae46e5f-82c1-4f5a-859b-fee466bedf39)
@@ -43,7 +46,7 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 
 ![Lab4Circuit2](https://github.com/laurshack/BAE305-SP24-Lab4/assets/130409872/ac235ecd-f359-457b-8405-0fcaea0fe3d3)
 
-2. Remove the 10KΩ resistor and connect the function generator to $V_{in}$. Use the oscilloscope to plot $V_{in}$ in channel 1 and $V_{out}$ in channel 2.
+2. Remove the 10KΩ resistor and connect the function generator to $V_{in}$. Use the oscilloscope to plot $V_{in}$ in channel 1 and $V_{out}$ in channel 
 
 3. Measure and calculate the gain of the circuit using the oscilloscope. 
 
@@ -54,13 +57,16 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 
 ![Lab3Circuit3](https://github.com/laurshack/BAE305-SP24-Lab4/assets/130409872/c1a76bf2-1f12-4e96-b9a5-348381ff2435)
 
-2. Remove the 10KΩ resistor and connect the function generator to $V_{in}$. Use the oscilloscope to plot $V_{in}$ in channel 1 and $V_{out}$ in channel 2.
+2. Remove the 10KΩ resistor and connect the function generator to $V_{in}$. Use the oscilloscope to plot $V_{in}$ in channel 1 and $V_{out}$ in channel
 
 3. Measure and calculate the gain of the circuit using the oscilloscope. 
 
 ### Part 2 - Op Amps and frequency response
 
 #### Circuit 4 - Voltage follower op amp circuit
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/f7410dfa-d866-4a45-b2fd-4898c6bd7c44)
+
 
 1. Construct the circuit below on a breadboard
 
@@ -72,6 +78,9 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
  
 #### Circuit 5 - integrating op amp circuit
 
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/3bef74cd-14d6-4cb0-9c93-4a243198ea7e)
+
+
 1. Construct the circuit below on a breadboard
 
 ![Lab4Circuit5](https://github.com/laurshack/BAE305-SP24-Lab4/assets/130409872/9dbfa0e5-067d-4030-b25a-243657f18fc7)
@@ -81,6 +90,9 @@ The purpose of this lab was to become familiar with operational amplifiers (op a
 3. Change the voltage and frequency and note any differences
 
 #### Circuit 6 - differentiating op amp circuit
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/180eaaa4-0874-4076-a9c5-d16061fed005)
+
 
 1. Construct the circuit below on a breadboard
 
