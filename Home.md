@@ -1,4 +1,4 @@
-# Lab 4 Report - Go Big: Operational Amplifiers *****Incomplete***
+# Lab 4 Report - Go Big: Operational Amplifiers 
 
 Group members:
 * Anastasia Myers
@@ -190,7 +190,7 @@ Input vs Output Voltages
     | 1 | 1 | ~1 |
     | 2 | 40 |  |
     | 3 | 1500 |  |
-
+As described in the conclusion, each amplifier circuit performed generally as expected with regard to the waves shown on the o-scope.
 
 - Comment on the limits of op amp circuits with respect to maximum output voltage.
   - The 8 pin DIP op amp chip is only accurate when the voltage supplied is between -12V and 12V. Outside of that range, it does not produce the expected $V_{out}$. This is demonstrated in the circuit 1 section. 
