@@ -193,7 +193,7 @@ Input vs Output Voltages
 As described in the conclusion, each amplifier circuit performed generally as expected with regard to the waves shown on the o-scope.
 
 - Comment on the limits of op amp circuits with respect to maximum output voltage.
-  - The 8 pin DIP op amp chip is only accurate when the voltage supplied is between -12V and 12V. Outside of that range, it does not produce the expected $V_{out}$. This is demonstrated in the circuit 1 section. 
+  - The 8 pin DIP op amp chip is only accurate when the voltage supplied is between -12V and 12V. Outside of that range, it does not produce the expected $V_{out}$, since the LM741 op amp does not use rail-to-rail. This is demonstrated in the circuit 1 section. 
 
 
 - Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?
