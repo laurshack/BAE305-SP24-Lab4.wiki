@@ -153,7 +153,7 @@ Input vs Output Voltages
 
 #### Circuit 3 - High gain inverting op amp
 
-
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/cbb6dd6c-cf95-47ac-a004-eb0416ded5e1)
 
 ### Part 2
 
