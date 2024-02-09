@@ -184,19 +184,20 @@ Input vs Output Voltages
 ## Discussion
 ***Part 1 Discussion Questions:***
 - Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
-  - $Gain = |V_{out} / V_{in}| = R_{f} / R_{i}$
+  - Inverting Op Amp: $Gain = |V_{out} / V_{in}| = R_{f} / R_{i}$
     | Circuit | Expected Gain | Recorded Gain |
     |:-------:|:-------------:|:-------------:|
-    | 1 | | |
-    | 2 | | |
-    | 3 | | |
+    | 1 | 1 |  |
+    | 2 | 40 |  |
+    | 3 | 1500 |  |
 
 
 - Comment on the limits of op amp circuits with respect to maximum output voltage.
-
+  - The limits
 
 
 - Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?
+  - The op amps are generally symmetric, as they are designed to be, but there are slight differences between the positive and negative voltages. This may be due to differing input bias currents from the fabrication of the component.
 
 
 
