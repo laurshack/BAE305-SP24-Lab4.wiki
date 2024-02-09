@@ -184,12 +184,26 @@ Input vs Output Voltages
 ## Discussion
 ***Part 1 Discussion Questions:***
 - Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
+  - $Gain = |V_{out} / V_{in}| = R_{f} / R_{i}$
+    | Circuit | Expected Gain | Recorded Gain |
+    |:-------:|:-------------:|:-------------:|
+    | 1 | | |
+    | 2 | | |
+    | 3 | | |
+
+
 - Comment on the limits of op amp circuits with respect to maximum output voltage.
+
+
+
 - Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?
 
-***Part 2 Discussion Question:*** Did the integrating and differentiating circuits perform the mathematical operations expected? Explain.
 
-Yes. For the integrating circuit, the oscilloscope shows the intregal of the input voltage. The differentiating circuit shows the derivative of the input voltage.
+
+***Part 2 Discussion Question:*** 
+- Did the integrating and differentiating circuits perform the mathematical operations expected? Explain.
+
+  - Yes. For the integrating circuit, the oscilloscope shows the intregal of the input voltage. The differentiating circuit shows the derivative of the input voltage.
 
 ## Conclusion
 This lab demonstrated how to use an op amp, specifically the 8 pin DIP op amp chip, in basic amplifying and signal conditioning circuits. Part one of this lab demonstrated that these op amps are mostly effective when used at voltages between -12V and +12V. This is shown in our data from circuit one, where the output voltage is almost exactly the negative value of the input voltage, except for the data points where $V_{in}$ is greater than 12V or less than -12V. For circuits 2-6, the waves on the o-scope, shown in the pictures above, clearly depict how the op amp functions in each different configuration. Circuits 2 and 3 show how an inverting op amp inverts the voltage from positive to negative, and comparing the two circuits shows a clear difference between a moderate and high gain. The o-scope readings for circuit 4 demonstrate how a voltage follower has a gain of 1, because the waves for $V_{in}$ (yellow) and $V_{out}$ (blue) are the same height and are almost identical. The o-scope results for circuit 5 show that the integrating op amp integrated $V_{in}$, which converted it from a sine wave (yellow) to a cosine wave (blue). Circuit 6 demonstrated how the differentiating op amp converts the square $V_{in}$ wave (yellow) into a spiky wave (blue) by differentiating the input.  
