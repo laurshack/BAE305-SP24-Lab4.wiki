@@ -155,20 +155,18 @@ Input vs Output Voltages
 
 ![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/a2b0bcb1-6d4f-4d58-84f1-b4377e1c49e9)
 
-![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/800d5449-c313-425d-91c6-55ad90ac090d)
-
 ![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/15dd58cb-205b-4d15-9911-0e496f610db9)
 
 
 #### Circuit 6 - differentiating op amp circuit
 
-![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/12ef93fe-aff2-4ad4-a787-42711d0ee23f)
+![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/907cb73e-dd1f-444e-a614-988e0aa08740)
 
 ![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/e87a888b-c579-4392-a531-f37ef948d40b)
 
 ![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/cfe1bfa8-205b-425b-b9f5-851070d8a6bc)
 
-![image](https://github.com/laurshack/BAE305-SP24-Lab4/assets/156240511/907cb73e-dd1f-444e-a614-988e0aa08740)
+
 
 
 ## Discussion
