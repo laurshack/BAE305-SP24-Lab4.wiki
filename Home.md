@@ -187,7 +187,7 @@ Input vs Output Voltages
   - Inverting Op Amp: $Gain = |V_{out} / V_{in}| = R_{f} / R_{i}$
     | Circuit | Expected Gain | Recorded Gain |
     |:-------:|:-------------:|:-------------:|
-    | 1 | 1 |  |
+    | 1 | 1 | ~1 |
     | 2 | 40 |  |
     | 3 | 1500 |  |
 
